@@ -16,3 +16,4 @@ EXPOSE 8082
 CMD ["java", "-jar", "target/product-service-0.0.1-SNAPSHOT.jar"]
 
 
+

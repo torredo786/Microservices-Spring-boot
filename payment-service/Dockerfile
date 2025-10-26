@@ -16,3 +16,4 @@ EXPOSE 8084
 CMD ["java", "-jar", "target/payment-service-0.0.1-SNAPSHOT.jar"]
 
 
+
